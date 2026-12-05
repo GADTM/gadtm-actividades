@@ -9,5 +9,16 @@
     "modos": "SSB, DVOICE, DMR",
     "links": "https://drive.google.com/file/d/18f48TCG-TosrGe2n9XZBMK6lvH40IZXD/view?usp=drive_link",
     "horaVisible": "UTC"
+  },
+  {
+    "id": "1796488867386",
+    "imagen": "https://res.cloudinary.com/dgv9hbtxd/image/upload/v1796488340/mwsz27rva4k6wnusqrb9.jpg",
+    "descripcion": "¡4.º ANIVERSARIO! Del GADTM\n\nCuatro años compartiendo frecuencia, amistad y pasión por la radio.\nTe invitamos a celebrar juntos nuestro 4to aniversario en el aire.\n📻 Activación Especial Conmemorativa\n🪪 Entrega de QSL y Certificado Especial\n📅 Fecha: 26/12 al 29/12/2026\n⏰ Horario: Inicio 00:00 UTC / FIN 29/12 23:00 UTC\n📡 Bandas: HF, VHF, UHF  Modos: SSB, FT8, DMR, DV, RTTY \n¡Te esperamos en frecuencia para brindar por muchos QSO más! 73.",
+    "inicio": "2026-12-26T00:00",
+    "fin": "2026-12-29T23:00",
+    "bandas": "70cm, 2M, HF",
+    "modos": "SSB, DVOICE, DMR, FT8, RTTY",
+    "links": "https://drive.google.com/drive/folders/16o_AkGhkGzTlOPDhaNF3lj0nBIoFQQyE?usp=sharing",
+    "horaVisible": ""
   }
 ]
